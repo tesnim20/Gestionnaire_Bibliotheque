@@ -1,0 +1,22 @@
+[
+    {
+        "titre": "Le Petit Prince",
+        "auteur": "Antoine de Saint-Exupery",
+        "annee": "1943"
+    },
+    {
+        "titre": "L'Etranger",
+        "auteur": "Albert Camus",
+        "annee": "1942"
+    },
+    {
+        "titre": "Les Miserables",
+        "auteur": "Victor Hugo",
+        "annee": "1862"
+    },
+    {
+        "titre": "War and Peace",
+        "auteur": "Leo Tolstoy",
+        "annee": "1845"
+    }
+]
